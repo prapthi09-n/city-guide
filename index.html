@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus City Guide | Multilingual Chatbot</title>
+    <meta name="description"
+        content="Personalized AI City Guide Chatbot for tourist places, emergency contacts, local transport, and food.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Sidebar for Quick Access -->
+        <aside class="sidebar">
+            <div class="logo-area">
+                <div class="logo-icon">📍</div>
+                <h3>Nexus Guide</h3>
+            </div>
+
+            <div class="categories">
+                <button class="category-btn active" data-category="general">
+                    <span class="icon">💬</span> General Info
+                </button>
+                <button class="category-btn" data-category="tourist">
+                    <span class="icon">🏛️</span> Tourist Places
+                </button>
+                <button class="category-btn" data-category="food">
+                    <span class="icon">🍕</span> Famous Food
+                </button>
+                <button class="category-btn" data-category="transport">
+                    <span class="icon">🚌</span> Local Transport
+                </button>
+                <button class="category-btn" data-category="emergency">
+                    <span class="icon">🚨</span> Emergency No.
+                </button>
+            </div>
+
+            <div style="margin-top: auto; padding-top: 20px; border-top: 1px solid var(--glass-border);">
+                <p style="font-size: 0.8rem; color: var(--text-secondary);">Nexus City Guide v1.0</p>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-area">
+            <header class="chat-header">
+                <div class="header-info">
+                    <h2 id="current-category-title">General Assistant</h2>
+                    <p style="font-size: 0.85rem; color: var(--text-secondary);">Real-time multilingual support</p>
+                </div>
+
+                <select id="language-selector">
+                    <option value="en">English 🇺🇸</option>
+                    <option value="hi">हिंदी 🇮🇳</option>
+                    <option value="kn">ಕನ್ನಡ 🇮🇳</option>
+                    <option value="ta">தமிழ் 🇮🇳</option>
+                    <option value="te">తెలుగు 🇮🇳</option>
+                    <option value="es">Español 🇪🇸</option>
+                    <option value="fr">Français 🇫🇷</option>
+                    <option value="de">Deutsch 🇩🇪</option>
+                    <option value="ja">日本語 🇯🇵</option>
+                </select>
+            </header>
+
+            <!-- Messages List -->
+            <div class="messages-container" id="messages-container">
+            </div>
+
+            <!-- Input Form -->
+            <div class="input-area">
+                <input type="text" id="user-input" placeholder="Ask about places, food, or transport..."
+                    autocomplete="off">
+                <button class="send-btn" id="send-btn" aria-label="Send message">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path>
+                    </svg>
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

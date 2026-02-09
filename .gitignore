@@ -1,0 +1,9 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Security: Ignore the real config file containing the API Key
+config.js
